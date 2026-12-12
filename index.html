@@ -1,0 +1,1676 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lau Calhas e Rufos | Fabricação e Instalação Sob Medida em Sumaré e Região</title>
+  <meta name="description" content="Fabricação, instalação e manutenção de calhas, rufos, pingadeiras, coxos, condutores e coifas em Sumaré, Hortolândia, Nova Odessa, Paulínia e região. Nota 4,9★ no Google." />
+  <meta name="theme-color" content="#1B313E" />
+
+  <!-- Open Graph / WhatsApp Preview -->
+  <meta property="og:title" content="Lau Calhas e Rufos | Atendimento em Sumaré e Região" />
+  <meta property="og:description" content="Acabamento limpo, vedação garantida e fabricação sob medida. Peça seu orçamento rápido pelo WhatsApp." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --navy: #1B313E;
+      --navy-dark: #12222C;
+      --navy-light: #254152;
+      --gold: #CBB486;
+      --gold-light: #DFCCA6;
+      --gold-dark: #A68F62;
+      --bg-light: #F8FAFC;
+      --white: #FFFFFF;
+      --text-main: #1E293B;
+      --text-muted: #64748B;
+      --border: #E2E8F0;
+      --whatsapp: #25D366;
+      --whatsapp-dark: #1EBE5D;
+      --radius: 14px;
+      --shadow-sm: 0 4px 12px rgba(27, 49, 62, 0.06);
+      --shadow-md: 0 12px 28px rgba(27, 49, 62, 0.12);
+      --shadow-lg: 0 20px 40px rgba(18, 34, 44, 0.22);
+      --transition: all 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--text-main);
+      background-color: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Montserrat', sans-serif;
+      line-height: 1.2;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* ================= HEADER / NAVBAR ================= */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      background: rgba(27, 49, 62, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(203, 180, 134, 0.18);
+      transition: var(--transition);
+    }
+
+    .navbar.scrolled {
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.25);
+      background: rgba(18, 34, 44, 0.98);
+    }
+
+    .navbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 78px;
+    }
+
+    .brand-link {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-svg {
+      height: 52px;
+      width: auto;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #E2E8F0;
+      font-size: 0.92rem;
+      font-weight: 500;
+      position: relative;
+      padding: 4px 0;
+      transition: color 0.25s ease;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0%;
+      height: 2px;
+      background: var(--gold);
+      transition: width 0.28s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .btn-nav-wa {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--gold);
+      color: var(--navy-dark);
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 11px 20px;
+      border-radius: 50px;
+      transition: var(--transition);
+      box-shadow: 0 4px 14px rgba(203, 180, 134, 0.28);
+    }
+
+    .btn-nav-wa:hover {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+    }
+
+    .mobile-toggle {
+      display: none;
+      background: none;
+      border: 1px solid rgba(203, 180, 134, 0.4);
+      color: var(--gold);
+      padding: 8px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    /* ================= HERO SECTION ================= */
+    .hero {
+      position: relative;
+      background: radial-gradient(circle at 85% 20%, #264354 0%, var(--navy) 48%, var(--navy-dark) 100%);
+      color: var(--white);
+      padding: 138px 0 88px;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: linear-gradient(rgba(203, 180, 134, 0.04) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(203, 180, 134, 0.04) 1px, transparent 1px);
+      background-size: 44px 44px;
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(203, 180, 134, 0.12);
+      border: 1px solid rgba(203, 180, 134, 0.35);
+      color: var(--gold-light);
+      padding: 7px 16px;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 22px;
+    }
+
+    .hero-badge .stars {
+      color: #FBBF24;
+      letter-spacing: 1px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 3.8vw, 3.15rem);
+      font-weight: 800;
+      margin-bottom: 20px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero h1 span {
+      color: var(--gold);
+    }
+
+    .hero-desc {
+      font-size: 1.1rem;
+      color: #CBD5E1;
+      margin-bottom: 32px;
+      max-width: 580px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+
+    .btn-primary-wa {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--whatsapp);
+      color: #062814;
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 16px 28px;
+      border-radius: 12px;
+      transition: var(--transition);
+      box-shadow: 0 10px 25px rgba(37, 211, 102, 0.3);
+    }
+
+    .btn-primary-wa:hover {
+      background: var(--whatsapp-dark);
+      color: var(--white);
+      transform: translateY(-3px);
+      box-shadow: 0 14px 30px rgba(37, 211, 102, 0.42);
+    }
+
+    .btn-secondary-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(203, 180, 134, 0.45);
+      color: var(--white);
+      font-weight: 600;
+      font-size: 0.98rem;
+      padding: 16px 24px;
+      border-radius: 12px;
+      transition: var(--transition);
+    }
+
+    .btn-secondary-outline:hover {
+      background: rgba(203, 180, 134, 0.14);
+      border-color: var(--gold);
+      transform: translateY(-2px);
+    }
+
+    .hero-trust-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      padding-top: 22px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 0.9rem;
+      color: #CBD5E1;
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .trust-item svg {
+      color: var(--gold);
+      flex-shrink: 0;
+    }
+
+    .hero-showcase {
+      position: relative;
+    }
+
+    .hero-card {
+      background: var(--navy-light);
+      border: 1px solid rgba(203, 180, 134, 0.3);
+      border-radius: 18px;
+      padding: 14px;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+    }
+
+    .hero-card-img-wrap {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      background: var(--navy-dark);
+    }
+
+    .hero-card-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+
+    .hero-card:hover .hero-card-img-wrap img {
+      transform: scale(1.04);
+    }
+
+    .hero-floating-tag {
+      position: absolute;
+      bottom: -18px;
+      left: 20px;
+      right: 20px;
+      background: var(--white);
+      color: var(--navy-dark);
+      padding: 14px 18px;
+      border-radius: 12px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border-left: 4px solid var(--gold);
+    }
+
+    .hero-floating-tag strong {
+      display: block;
+      font-size: 0.92rem;
+    }
+
+    .hero-floating-tag span {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* ================= SECTION HEADERS ================= */
+    .section-padding {
+      padding: 88px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 54px;
+    }
+
+    .section-eyebrow {
+      display: inline-block;
+      color: var(--gold-dark);
+      font-weight: 700;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      margin-bottom: 10px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.75rem, 3vw, 2.45rem);
+      color: var(--navy);
+      margin-bottom: 14px;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 1.02rem;
+    }
+
+    /* ================= SERVICES GRID (INTERACTIVE CARDS) ================= */
+    .services-section {
+      background: var(--bg-light);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 26px;
+    }
+
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 34px 28px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: var(--transition);
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+      overflow: hidden;
+    }
+
+    .service-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: linear-gradient(90deg, var(--navy), var(--gold));
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.35s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-7px);
+      border-color: var(--gold);
+      box-shadow: var(--shadow-md);
+    }
+
+    .service-card:hover::before {
+      transform: scaleX(1);
+    }
+
+    /* Hexagonal Icon Frame inspired by reference site */
+    .hex-icon-wrap {
+      width: 68px;
+      height: 74px;
+      margin-bottom: 22px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(27, 49, 62, 0.06);
+      clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+      transition: var(--transition);
+    }
+
+    .hex-icon-inner {
+      width: 62px;
+      height: 68px;
+      background: var(--white);
+      clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--navy);
+      transition: var(--transition);
+    }
+
+    .service-card:hover .hex-icon-wrap {
+      background: var(--gold);
+      transform: scale(1.06) rotate(3deg);
+    }
+
+    .service-card:hover .hex-icon-inner {
+      background: var(--navy);
+      color: var(--gold);
+    }
+
+    .service-card h3 {
+      font-size: 1.2rem;
+      color: var(--navy);
+      margin-bottom: 12px;
+      transition: color 0.25s ease;
+    }
+
+    .service-card:hover h3 {
+      color: var(--navy-dark);
+    }
+
+    .service-card p {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      margin-bottom: 22px;
+    }
+
+    .service-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--navy);
+      transition: var(--transition);
+    }
+
+    .service-cta span {
+      transition: transform 0.25s ease;
+    }
+
+    .service-card:hover .service-cta {
+      color: var(--gold-dark);
+    }
+
+    .service-card:hover .service-cta span {
+      transform: translateX(5px);
+    }
+
+    /* ================= STATS / AUTHORITY STRIP ================= */
+    .stats-band {
+      background: var(--navy);
+      color: var(--white);
+      padding: 64px 0;
+      position: relative;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      text-align: center;
+    }
+
+    .stat-box {
+      padding: 20px;
+      border-right: 1px solid rgba(203, 180, 134, 0.16);
+    }
+
+    .stat-box:last-child {
+      border-right: none;
+    }
+
+    .stat-number {
+      font-family: 'Montserrat', sans-serif;
+      font-size: clamp(2rem, 3.2vw, 2.75rem);
+      font-weight: 800;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+
+    .stat-label {
+      font-size: 0.92rem;
+      color: #CBD5E1;
+      font-weight: 500;
+    }
+
+    /* ================= BEFORE & AFTER + PORTFOLIO GALLERY ================= */
+    .gallery-section {
+      background: var(--white);
+    }
+
+    .gallery-filters {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 36px;
+    }
+
+    .filter-btn {
+      background: var(--bg-light);
+      border: 1px solid var(--border);
+      color: var(--text-main);
+      font-weight: 600;
+      font-size: 0.88rem;
+      padding: 9px 20px;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: var(--navy);
+      color: var(--gold);
+      border-color: var(--navy);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .gallery-item {
+      position: relative;
+      border-radius: var(--radius);
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      background: var(--navy-dark);
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+    }
+
+    .gallery-item.featured {
+      grid-column: span 2;
+      aspect-ratio: 16 / 9;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .gallery-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(18, 34, 44, 0.88) 0%, rgba(18, 34, 44, 0.1) 55%, transparent 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 20px;
+      color: var(--white);
+      opacity: 0.92;
+      transition: var(--transition);
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.06);
+    }
+
+    .gallery-tag {
+      display: inline-block;
+      width: fit-content;
+      background: var(--gold);
+      color: var(--navy-dark);
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 4px;
+      margin-bottom: 6px;
+    }
+
+    .gallery-overlay h4 {
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    /* ================= REVIEWS / SOCIAL PROOF (PRINTS REAIS DO GOOGLE) ================= */
+    .reviews-section {
+      background: var(--bg-light);
+    }
+
+    .google-summary-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--white);
+      border: 1px solid var(--border);
+      padding: 10px 22px;
+      border-radius: 50px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 18px;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .review-screenshot-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: var(--transition);
+      cursor: pointer;
+    }
+
+    .review-screenshot-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--gold);
+      box-shadow: var(--shadow-md);
+    }
+
+    .review-img-frame {
+      border-radius: 10px;
+      overflow: hidden;
+      background: #1E1F22;
+      border: 1px solid rgba(27, 49, 62, 0.08);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 170px;
+    }
+
+    .review-img-frame img {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      transition: transform 0.35s ease;
+    }
+
+    .review-screenshot-card:hover .review-img-frame img {
+      transform: scale(1.02);
+    }
+
+    .review-card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .verified-google-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    /* ================= COVERAGE AREA (20KM RADIUS) & QUICK QUOTE FORM ================= */
+    .coverage-section {
+      background: var(--white);
+    }
+
+    .coverage-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 44px;
+      align-items: start;
+    }
+
+    .cities-box {
+      background: var(--navy);
+      color: var(--white);
+      border-radius: 18px;
+      padding: 36px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .cities-box h3 {
+      font-size: 1.5rem;
+      margin-bottom: 12px;
+      color: var(--gold);
+    }
+
+    .cities-box p {
+      color: #CBD5E1;
+      font-size: 0.95rem;
+      margin-bottom: 24px;
+    }
+
+    .cities-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .city-chip {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(203, 180, 134, 0.35);
+      color: var(--white);
+      padding: 8px 15px;
+      border-radius: 50px;
+      font-size: 0.86rem;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: var(--transition);
+    }
+
+    .city-chip.hub {
+      background: var(--gold);
+      color: var(--navy-dark);
+      font-weight: 700;
+    }
+
+    .city-chip:hover {
+      transform: translateY(-2px);
+      border-color: var(--gold);
+    }
+
+    .schedule-card {
+      background: rgba(18, 34, 44, 0.65);
+      border-radius: 12px;
+      padding: 18px;
+      border-left: 3px solid var(--gold);
+      font-size: 0.9rem;
+      color: #E2E8F0;
+    }
+
+    .quote-form-card {
+      background: var(--bg-light);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 36px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .quote-form-card h3 {
+      font-size: 1.45rem;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+
+    .quote-form-card p {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      margin-bottom: 24px;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 12px 15px;
+      border: 1px solid #CBD5E1;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      background: var(--white);
+      transition: border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--navy);
+      box-shadow: 0 0 0 3px rgba(27, 49, 62, 0.12);
+    }
+
+    .btn-submit-wa {
+      width: 100%;
+      border: none;
+      cursor: pointer;
+      justify-content: center;
+      margin-top: 8px;
+    }
+
+    /* ================= FOOTER ================= */
+    .footer {
+      background: var(--navy-dark);
+      color: #94A3B8;
+      padding: 54px 0 28px;
+      border-top: 1px solid rgba(203, 180, 134, 0.2);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 36px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .footer h4 {
+      color: var(--white);
+      font-size: 1rem;
+      margin-bottom: 14px;
+    }
+
+    .footer-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.9rem;
+    }
+
+    .footer-list a:hover {
+      color: var(--gold);
+    }
+
+    .footer-bottom {
+      padding-top: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.84rem;
+    }
+
+    /* ================= FLOATING WHATSAPP BUTTON ================= */
+    .floating-wa {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 999;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--whatsapp);
+      color: #052612;
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 14px 20px;
+      border-radius: 50px;
+      box-shadow: 0 10px 28px rgba(37, 211, 102, 0.42);
+      transition: var(--transition);
+    }
+
+    .floating-wa:hover {
+      background: var(--whatsapp-dark);
+      color: var(--white);
+      transform: translateY(-3px) scale(1.02);
+    }
+
+    /* ================= LIGHTBOX MODAL ================= */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(10, 20, 28, 0.92);
+      z-index: 2000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox-content {
+      max-width: 920px;
+      width: 100%;
+      position: relative;
+      text-align: center;
+    }
+
+    .lightbox-content img {
+      max-height: 78vh;
+      margin: 0 auto;
+      border-radius: 12px;
+      border: 2px solid var(--gold);
+    }
+
+    .lightbox-caption {
+      color: var(--white);
+      margin-top: 14px;
+      font-weight: 600;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: -42px;
+      right: 0;
+      background: none;
+      border: none;
+      color: var(--gold);
+      font-size: 2rem;
+      cursor: pointer;
+    }
+
+    /* ================= REVEAL ANIMATION ================= */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 992px) {
+      .hero-grid,
+      .coverage-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .services-grid,
+      .reviews-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .stat-box:nth-child(2) {
+        border-right: none;
+      }
+
+      .gallery-item.featured {
+        grid-column: span 1;
+        aspect-ratio: 4 / 3;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 78px;
+        left: 0;
+        width: 100%;
+        background: var(--navy-dark);
+        flex-direction: column;
+        padding: 20px;
+        gap: 16px;
+        border-bottom: 1px solid rgba(203, 180, 134, 0.2);
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .mobile-toggle {
+        display: block;
+      }
+
+      .btn-nav-wa span {
+        display: none;
+      }
+
+      .services-grid,
+      .gallery-grid,
+      .reviews-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .floating-wa span {
+        display: none;
+      }
+
+      .floating-wa {
+        padding: 15px;
+        border-radius: 50%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#inicio" class="brand-link" aria-label="Lau Calhas e Rufos - Início">
+        <!-- Logo SVG Vetorial Fiel à Identidade Visual -->
+        <svg class="brand-svg" viewBox="0 0 320 92" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M126 14H133V26" stroke="#CBB486" stroke-width="5" stroke-linecap="square"/>
+          <path d="M104 38L146 11L218 38H195L146 18L108 40" fill="#CBB486"/>
+          <path d="M104 40L146 12L218 40" stroke="#CBB486" stroke-width="2.5"/>
+          <rect x="137" y="25" width="7" height="7" fill="#CBB486"/>
+          <rect x="147" y="25" width="7" height="7" fill="#CBB486"/>
+          <rect x="137" y="34" width="7" height="7" fill="#CBB486"/>
+          <rect x="147" y="34" width="7" height="7" fill="#CBB486"/>
+          <text x="160" y="66" text-anchor="middle" fill="#CBB486" font-family="Montserrat, sans-serif" font-weight="400" font-size="25" letter-spacing="7">LAU CALHAS</text>
+          <line x1="88" y1="73" x2="232" y2="73" stroke="#CBB486" stroke-width="1.5"/>
+          <text x="160" y="86" text-anchor="middle" fill="#CBB486" font-family="Montserrat, sans-serif" font-weight="600" font-size="8.5" letter-spacing="4.5">LOJA DE CALHAS</text>
+        </svg>
+      </a>
+
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#obras">Obras Realizadas</a></li>
+          <li><a href="#avaliacoes">Avaliações (4,9★)</a></li>
+          <li><a href="#cobertura">Área de Atendimento</a></li>
+        </ul>
+      </nav>
+
+      <div style="display:flex; align-items:center; gap:10px;">
+        <a href="https://wa.me/5519981683812?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Lau%20Calhas%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="btn-nav-wa">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+          <span>(19) 98168-3812</span>
+        </a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Abrir Menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="inicio">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-badge">
+          <span class="stars">★★★★★</span>
+          <span>4,9 no Google (16 avaliações reais)</span>
+        </div>
+
+        <h1>Fabricação e Instalação de <span>Calhas e Rufos</span> Sob Medida</h1>
+
+        <p class="hero-desc">
+          Proteja sua obra contra infiltrações com acabamento limpo, caimento preciso e vedação reforçada. Atendimento rápido em <strong>Sumaré e toda a região</strong> para residências, comércios e galpões.
+        </p>
+
+        <div class="hero-actions">
+          <a href="https://wa.me/5519981683812?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20calhas%20ou%20rufos." target="_blank" rel="noopener" class="btn-primary-wa">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+            Pedir Orçamento no WhatsApp
+          </a>
+          <a href="#servicos" class="btn-secondary-outline">
+            Ver Nossos Serviços
+          </a>
+        </div>
+
+        <div class="hero-trust-strip">
+          <div class="trust-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Fabricação própria sob medida</span>
+          </div>
+          <div class="trust-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Atendimento em Sumaré e Região</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-showcase">
+        <div class="hero-card">
+          <div class="hero-card-img-wrap">
+            <img src="https://drive.google.com/thumbnail?id=1RfH5biU0olw6bofwmX5iyPnkeUlDQBor&sz=w1000"
+                 onerror="this.src='assets/Antes e depois.png'"
+                 alt="Antes e depois de instalação de rufo e calha pela Lau Calhas" />
+          </div>
+          <div class="hero-floating-tag">
+            <div>
+              <strong>Transformação Real (Antes e Depois)</strong>
+              <span>Vedação definitiva e acabamento alinhado no telhado</span>
+            </div>
+            <span style="background:var(--navy); color:var(--gold); padding:6px 12px; border-radius:8px; font-weight:700; font-size:0.78rem; white-space:nowrap;">100% Sob Medida</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SERVIÇOS (6 CARDS INTERATIVOS) ================= -->
+  <section class="section-padding services-section" id="servicos">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Soluções Completas em Funilaria</span>
+        <h2>Nossos Serviços de Calheiro</h2>
+        <p>Clique em qualquer serviço abaixo para solicitar seu orçamento diretamente pelo WhatsApp com atendimento técnico especializado.</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Card 1 -->
+        <a href="https://wa.me/5519981683812?text=Ol%C3%A1!%20Vi%20o%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20Fabrica%C3%A7%C3%A3o%20de%20Calhas%20Sob%20Medida." target="_blank" rel="noopener" class="service-card reveal">
+          <div>
+            <div class="hex-icon-wrap">
+              <div class="hex-icon-inner">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+              </div>
+            </div>
+            <h3>Fabricação de Calhas</h3>
+            <p>Produção própria de calhas moldura, americanas e de beiral em chapa galvanizada, galvalume ou alumínio, dobradas sob medida para sua obra.</p>
+          </div>
+          <div class="service-cta">Solicitar orçamento <span>→</span></div>
+        </a>
+
+        <!-- Card 2 -->
+        <a href="https://wa.me/5519981683812?text=Ol%C3%A1!%20Vi%20o%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20Instala%C3%A7%C3%A3o%20de%20Calhas." target="_blank" rel="noopener" class="service-card reveal">
+          <div>
+            <div class="hex-icon-wrap">
+              <div class="hex-icon-inner">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+              </div>
+            </div>
+            <h3>Instalação de Calhas</h3>
+            <p>Montagem técnica com nivelamento e caimento exatos para escoamento rápido da água da chuva, evitando transbordamentos e umidade nas paredes.</p>
+          </div>
+          <div class="service-cta">Solicitar orçamento <span>→</span></div>
+        </a>
+
+        <!-- Card 3 -->
+        <a href="https://wa.me/5519981683812?text=Ol%C3%A1!%20Vi%20o%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20Rufos%20e%20Pingadeiras." target="_blank" rel="noopener" class="service-card reveal">
+          <div>
+            <div class="hex-icon-wrap">
+              <div class="hex-icon-inner">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+            </div>
+            <h3>Rufos e Pingadeiras</h3>
+            <p>Proteção definitiva contra infiltração em muros de divisa, encostos de telhado e platibandas com cortes precisos e vedação profissional.</p>
+          </div>
+          <div class="service-cta">Solicitar orçamento <span>→</span></div>
+        </a>
+
+        <!-- Card 4 -->
+        <a href="https://wa.me/5519981683812?text=Ol%C3%A1!%20Vi%20o%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20Manuten%C3%A7%C3%A3o%20e%20Reparos%20de%20Calhas." target="_blank" rel="noopener" class="service-card reveal">
+          <div>
+            <div class="hex-icon-wrap">
+              <div class="hex-icon-inner">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+              </div>
+            </div>
+            <h3>Manutenção de Calhas</h3>
+            <p>Eliminação de goteiras e vazamentos, troca de trechos enferrujados, vedação de emendas e revisão preventiva para proteger forros e lajes.</p>
+          </div>
+          <div class="service-cta">Solicitar orçamento <span>→</span></div>
+        </a>
+
+        <!-- Card 5 -->
+        <a href="https://wa.me/5519981683812?text=Ol%C3%A1!%20Vi%20o%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20Condutores%2C%20Coxos%20e%20Coifas." target="_blank" rel="noopener" class="service-card reveal">
+          <div>
+            <div class="hex-icon-wrap">
+              <div class="hex-icon-inner">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
+              </div>
+            </div>
+            <h3>Condutores, Coxos e Coifas</h3>
+            <p>Fabricação e instalação de tubos condutores pluviais, calhas tipo coxo para águas-furtadas e coifas metálicas sob encomenda.</p>
+          </div>
+          <div class="service-cta">Solicitar orçamento <span>→</span></div>
+        </a>
+
+        <!-- Card 6 -->
+        <a href="https://wa.me/5519981683812?text=Ol%C3%A1!%20Vi%20o%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20um%20Projeto%20Especial%20ou%20Tubula%C3%A7%C3%A3o." target="_blank" rel="noopener" class="service-card reveal">
+          <div>
+            <div class="hex-icon-wrap">
+              <div class="hex-icon-inner">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+              </div>
+            </div>
+            <h3>Projetos Especiais</h3>
+            <p>Peças dobradas sob desenho para obras residenciais, comerciais e industriais em Sumaré e raio de 20 km com agilidade na entrega.</p>
+          </div>
+          <div class="service-cta">Solicitar orçamento <span>→</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAIXA DE AUTORIDADE ================= -->
+  <section class="stats-band">
+    <div class="container stats-grid">
+      <div class="stat-box reveal">
+        <div class="stat-number">4,9★</div>
+        <div class="stat-label">Nota Média no Google Maps</div>
+      </div>
+      <div class="stat-box reveal">
+        <div class="stat-number">100%</div>
+        <div class="stat-label">Fabricação Sob Medida</div>
+      </div>
+      <div class="stat-box reveal">
+        <div class="stat-number">20 km</div>
+        <div class="stat-label">Raio de Atendimento Regional</div>
+      </div>
+      <div class="stat-box reveal">
+        <div class="stat-number">16+</div>
+        <div class="stat-label">Avaliações 5 Estrelas Verificadas</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GALERIA DE OBRAS REAIS ================= -->
+  <section class="section-padding gallery-section" id="obras">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Portfólio Real</span>
+        <h2>Acabamento e Precisão em Cada Obra</h2>
+        <p>Confira fotos reais de instalações de rufos, calhas e transformações executadas pela nossa equipe.</p>
+      </div>
+
+      <div class="gallery-filters">
+        <button class="filter-btn active" data-filter="all">Todos os Trabalhos</button>
+        <button class="filter-btn" data-filter="antes-depois">Antes e Depois</button>
+        <button class="filter-btn" data-filter="rufos">Rufos e Pingadeiras</button>
+        <button class="filter-btn" data-filter="calhas">Calhas e Acabamentos</button>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <!-- Foto Destaque: Antes e Depois -->
+        <div class="gallery-item featured" data-category="antes-depois" data-caption="Antes e Depois — Instalação completa com vedação reforçada">
+          <img src="https://drive.google.com/thumbnail?id=1RfH5biU0olw6bofwmX5iyPnkeUlDQBor&sz=w1000"
+               onerror="this.src='assets/Antes e depois.png'"
+               alt="Antes e Depois instalação de rufos e calhas" />
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Antes e Depois</span>
+            <h4>Recuperação e Vedação Completa de Telhado</h4>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="rufos" data-caption="Instalação de Rufo Externo com acabamento alinhado">
+          <img src="https://drive.google.com/thumbnail?id=1sa3hKAOPksbGvGlXx1VuT-22VSJkwncQ&sz=w800"
+               onerror="this.src='assets/Rufo1.png'"
+               alt="Instalação de Rufo 1" />
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Rufos</span>
+            <h4>Rufo de Encosto Sob Medida</h4>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="rufos" data-caption="Proteção contra infiltração em muro e platibanda">
+          <img src="https://drive.google.com/thumbnail?id=1xSNIJ49RdoA58xesHo7KaVuK8HxNUb_b&sz=w800"
+               onerror="this.src='assets/Rufo2.png'"
+               alt="Instalação de Rufo 2" />
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Rufos e Pingadeiras</span>
+            <h4>Acabamento em Muro de Divisa</h4>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="calhas" data-caption="Calha e rufo instalados com caimento preciso">
+          <img src="https://drive.google.com/thumbnail?id=1MESgYpVeP-LlmZLKfEgBwgXfQZGrB5l5&sz=w800"
+               onerror="this.src='assets/Rufo3.png'"
+               alt="Instalação de Rufo 3" />
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Calhas e Rufos</span>
+            <h4>Escoamento Pluvial Residencial</h4>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="rufos" data-caption="Vedação de emendas e fixação reforçada">
+          <img src="https://drive.google.com/thumbnail?id=1bHaFVWlZ_Xd0Pk40FV1-6f_MvVlw6ByW&sz=w800"
+               onerror="this.src='assets/Rufo4.png'"
+               alt="Instalação de Rufo 4" />
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Rufos</span>
+            <h4>Vedação de Alta Durabilidade</h4>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="calhas" data-caption="Corte e dobra sob medida para telhado embutido">
+          <img src="https://drive.google.com/thumbnail?id=13u_LNFZ4af9WaCBTqIyoM-af6oDPGXVb&sz=w800"
+               onerror="this.src='assets/Rufo5.png'"
+               alt="Instalação de Rufo 5" />
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Calhas</span>
+            <h4>Calha Interna e Rufo Lateral</h4>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="rufos" data-caption="Detalhe de acabamento limpo em encontro de telhado">
+          <img src="https://drive.google.com/thumbnail?id=1Ku6Kbg4UA9DzloOnXRCQwbDlAp-7LBh2&sz=w800"
+               onerror="this.src='assets/Rufo7.png'"
+               alt="Instalação de Rufo 7" />
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Rufos</span>
+            <h4>Detalhe de Acabamento Superior</h4>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="calhas" data-caption="Instalação limpa e segura em área residencial">
+          <img src="https://drive.google.com/thumbnail?id=1G9F1Z4besqPTisx5uNLj6SI5mTUsp7HB&sz=w800"
+               onerror="this.src='assets/Rufo9.png'"
+               alt="Instalação de Rufo 9" />
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Obra Concluída</span>
+            <h4>Instalação Residencial Completa</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROVA SOCIAL / PRINTS REAIS DO GOOGLE ================= -->
+  <section class="section-padding reviews-section" id="avaliacoes">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="google-summary-pill">
+          <span style="color:#F59E0B;">★★★★★</span>
+          <span>4,9 de 5,0 no Google</span>
+        </div>
+        <h2>Avaliações Reais de Clientes</h2>
+        <p>Capturas diretas das avaliações verificadas no nosso perfil do Google Maps. Clique em qualquer avaliação para ampliar.</p>
+      </div>
+
+      <div class="reviews-grid">
+        <!-- Print Avaliação 1 -->
+        <div class="review-screenshot-card reveal" data-caption="Avaliação verificada no Google Maps — Nota 5 estrelas">
+          <div class="review-img-frame">
+            <img src="https://drive.google.com/thumbnail?id=1i0dbHTAkA7pbCcsKMfwTQb5WmUU34GVE&sz=w800"
+                 onerror="this.src='assets/Avaliação1.png'"
+                 alt="Avaliação 1 Google Maps — Excelente experiência, profissionalismo, pontualidade e honestidade" />
+          </div>
+          <div class="review-card-footer">
+            <span class="verified-google-badge">
+              <span style="color:#F59E0B;">★★★★★</span> Google Maps
+            </span>
+            <span>Clique para ampliar</span>
+          </div>
+        </div>
+
+        <!-- Print Avaliação 2 -->
+        <div class="review-screenshot-card reveal" data-caption="Avaliação verificada no Google Maps — Nota 5 estrelas">
+          <div class="review-img-frame">
+            <img src="https://drive.google.com/thumbnail?id=1dJHEh7hT3wO8NbSt0WffOFChJ7AORrgW&sz=w800"
+                 onerror="this.src='assets/Avaliação2.png'"
+                 alt="Avaliação 2 Google Maps — Cliente satisfeito Lau Calhas" />
+          </div>
+          <div class="review-card-footer">
+            <span class="verified-google-badge">
+              <span style="color:#F59E0B;">★★★★★</span> Google Maps
+            </span>
+            <span>Clique para ampliar</span>
+          </div>
+        </div>
+
+        <!-- Print Avaliação 3 -->
+        <div class="review-screenshot-card reveal" data-caption="Avaliação verificada no Google Maps — Nota 5 estrelas">
+          <div class="review-img-frame">
+            <img src="https://drive.google.com/thumbnail?id=16WnTYdAwvlGelDvIImgyQLBvX2Ff_I-m&sz=w800"
+                 onerror="this.src='assets/Avaliação3.png'"
+                 alt="Avaliação 3 Google Maps — Cliente satisfeito Lau Calhas" />
+          </div>
+          <div class="review-card-footer">
+            <span class="verified-google-badge">
+              <span style="color:#F59E0B;">★★★★★</span> Google Maps
+            </span>
+            <span>Clique para ampliar</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ÁREA DE ATENDIMENTO (RAIO 20KM) + ORÇAMENTO ================= -->
+  <section class="section-padding coverage-section" id="cobertura">
+    <div class="container coverage-grid">
+      <div class="cities-box reveal">
+        <span class="section-eyebrow" style="color:var(--gold-light);">Raio de 20 km a partir de Sumaré</span>
+        <h3>Atendimento em Sumaré e Região</h3>
+        <p>Levamos nossa estrutura de medição, fabricação sob medida e instalação até a sua obra nas principais cidades num raio de 20 km:</p>
+
+        <div class="cities-chips">
+          <span class="city-chip hub">📍 Sumaré (Base Regional)</span>
+          <span class="city-chip">Hortolândia</span>
+          <span class="city-chip">Nova Odessa</span>
+          <span class="city-chip">Paulínia</span>
+          <span class="city-chip">Americana</span>
+          <span class="city-chip">Monte Mor</span>
+          <span class="city-chip">Santa Bárbara d'Oeste</span>
+          <span class="city-chip">Campinas (Região Oeste/Norte)</span>
+        </div>
+
+        <div class="schedule-card">
+          <strong>Horário de Atendimento:</strong><br />
+          Segunda a Sexta-feira, até às 17h00.<br />
+          <span style="color:var(--gold-light); font-size:0.84rem;">Orçamentos e agendamentos rápidos via WhatsApp.</span>
+        </div>
+      </div>
+
+      <div class="quote-form-card reveal">
+        <h3>Peça Seu Orçamento Rápido</h3>
+        <p>Preencha os dados abaixo e envie direto para o nosso WhatsApp com as informações já organizadas.</p>
+
+        <form id="whatsappForm">
+          <div class="form-group">
+            <label for="clientName">Seu Nome</label>
+            <input type="text" id="clientName" class="form-control" placeholder="Ex: João Silva" required />
+          </div>
+
+          <div class="form-group">
+            <label for="clientCity">Cidade / Bairro</label>
+            <select id="clientCity" class="form-control">
+              <option value="Sumaré">Sumaré</option>
+              <option value="Hortolândia">Hortolândia</option>
+              <option value="Nova Odessa">Nova Odessa</option>
+              <option value="Paulínia">Paulínia</option>
+              <option value="Americana">Americana</option>
+              <option value="Monte Mor">Monte Mor</option>
+              <option value="Santa Bárbara d'Oeste">Santa Bárbara d'Oeste</option>
+              <option value="Campinas">Campinas</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="serviceType">Serviço Desejado</label>
+            <select id="serviceType" class="form-control">
+              <option value="Instalação de Calhas">Instalação de Calhas</option>
+              <option value="Rufos e Pingadeiras">Rufos e Pingadeiras</option>
+              <option value="Fabricação Sob Medida">Fabricação Sob Medida</option>
+              <option value="Manutenção / Reparo de Vazamento">Manutenção / Reparo de Vazamento</option>
+              <option value="Condutores, Coxos ou Coifas">Condutores, Coxos ou Coifas</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="clientNotes">Detalhes da Obra (Opcional)</label>
+            <textarea id="clientNotes" rows="3" class="form-control" placeholder="Ex: Preciso de 15 metros de rufo para muro de divisa..."></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary-wa btn-submit-wa">
+            Enviar Pedido no WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <svg style="height:56px; margin-bottom:14px;" viewBox="0 0 320 92" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M126 14H133V26" stroke="#CBB486" stroke-width="5" stroke-linecap="square"/>
+            <path d="M104 38L146 11L218 38H195L146 18L108 40" fill="#CBB486"/>
+            <rect x="137" y="25" width="7" height="7" fill="#CBB486"/>
+            <rect x="147" y="25" width="7" height="7" fill="#CBB486"/>
+            <rect x="137" y="34" width="7" height="7" fill="#CBB486"/>
+            <rect x="147" y="34" width="7" height="7" fill="#CBB486"/>
+            <text x="160" y="66" text-anchor="middle" fill="#CBB486" font-family="Montserrat, sans-serif" font-weight="400" font-size="25" letter-spacing="7">LAU CALHAS</text>
+            <line x1="88" y1="73" x2="232" y2="73" stroke="#CBB486" stroke-width="1.5"/>
+            <text x="160" y="86" text-anchor="middle" fill="#CBB486" font-family="Montserrat, sans-serif" font-weight="600" font-size="8.5" letter-spacing="4.5">LOJA DE CALHAS</text>
+          </svg>
+          <p style="font-size:0.9rem; max-width:340px;">
+            Especialistas em fabricação, instalação e manutenção de calhas, rufos e pingadeiras sob medida. Atendimento em Sumaré e Região.
+          </p>
+        </div>
+
+        <div>
+          <h4>Serviços</h4>
+          <ul class="footer-list">
+            <li><a href="#servicos">Fabricação de Calhas</a></li>
+            <li><a href="#servicos">Instalação de Calhas</a></li>
+            <li><a href="#servicos">Rufos e Pingadeiras</a></li>
+            <li><a href="#servicos">Manutenção e Reparos</a></li>
+            <li><a href="#servicos">Condutores, Coxos e Coifas</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contato e Atendimento</h4>
+          <ul class="footer-list">
+            <li>📍 Atendimento em Sumaré e Região (Raio 20 km)</li>
+            <li>📱 WhatsApp: <a href="https://wa.me/5519981683812" target="_blank" rel="noopener" style="color:var(--gold); font-weight:600;">(19) 98168-3812</a></li>
+            <li>🕒 Seg a Sex: até 17h00</li>
+            <li>⭐ Nota 4,9 no Google Maps</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Lau Calhas e Rufos. Todos os direitos reservados.</span>
+        <span>Atendimento em Sumaré e Região</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= FLOATING WHATSAPP ================= -->
+  <a href="https://wa.me/5519981683812?text=Ol%C3%A1!%20Gostaria%20de%20falar%20com%20a%20Lau%20Calhas%20sobre%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="floating-wa" aria-label="Fale conosco pelo WhatsApp">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+    <span>Orçamento Rápido no WhatsApp</span>
+  </a>
+
+  <!-- ================= LIGHTBOX MODAL ================= -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Fechar imagem">&times;</button>
+      <img id="lightboxImg" src="" alt="Ampliação" />
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- ================= JAVASCRIPT ================= -->
+  <script>
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 30);
+    });
+
+    // Mobile menu toggle
+    const mobileToggle = document.getElementById('mobileToggle');
+    const navLinks = document.getElementById('navLinks');
+    mobileToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => navLinks.classList.remove('open'));
+    });
+
+    // Scroll reveal observer
+    const revealEls = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(el => revealObserver.observe(el));
+
+    // Gallery category filter
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const galleryItems = document.querySelectorAll('.gallery-item');
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        galleryItems.forEach(item => {
+          if (filter === 'all' || item.dataset.category === filter) {
+            item.style.display = 'block';
+          } else {
+            item.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Lightbox for both Gallery Items and Review Screenshots
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxCaption = document.getElementById('lightboxCaption');
+    const lightboxClose = document.getElementById('lightboxClose');
+
+    document.querySelectorAll('.gallery-item, .review-screenshot-card').forEach(card => {
+      card.addEventListener('click', () => {
+        const img = card.querySelector('img');
+        lightboxImg.src = img.src;
+        lightboxCaption.textContent = card.dataset.caption || '';
+        lightbox.classList.add('open');
+      });
+    });
+
+    lightboxClose.addEventListener('click', () => lightbox.classList.remove('open'));
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) lightbox.classList.remove('open');
+    });
+
+    // WhatsApp Form Builder
+    document.getElementById('whatsappForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('clientName').value.trim();
+      const city = document.getElementById('clientCity').value;
+      const service = document.getElementById('serviceType').value;
+      const notes = document.getElementById('clientNotes').value.trim();
+
+      let msg = `Olá! Meu nome é *${name}* (de *${city}*).%0A`;
+      msg += `Vim pelo site da *Lau Calhas* e gostaria de um orçamento para: *${service}*.`;
+      if (notes) {
+        msg += `%0A%0A*Detalhes:* ${encodeURIComponent(notes)}`;
+      }
+
+      window.open(`https://wa.me/5519981683812?text=${msg}`, '_blank', 'noopener');
+    });
+  </script>
+</body>
+</html>
